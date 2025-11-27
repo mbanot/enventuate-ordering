@@ -1,0 +1,4 @@
+server:
+  port: 8080
+
+# Spring Cloud Gateway configuration can be added here 

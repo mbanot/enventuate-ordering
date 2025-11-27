@@ -1,0 +1,25 @@
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres_inventory:5432/inventorydb
+    username: inventoryuser
+    password: inventorypass
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+# Kafka configuration
+spring:
+  kafka:
+    bootstrap-servers: kafka:9092
+
+# Eventuate Tram configuration (placeholders, adjust as needed)
+eventuate:
+  local:
+    kafka:
+      bootstrapServers: kafka:9092
+    # Add other Eventuate Tram properties as needed 

@@ -1,0 +1,25 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres_order:5432/orderdb
+    username: orderuser
+    password: orderpass
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+# Kafka configuration
+spring:
+  kafka:
+    bootstrap-servers: kafka:9092
+
+# Eventuate Tram configuration (placeholders, adjust as needed)
+eventuate:
+  local:
+    kafka:
+      bootstrapServers: kafka:9092
+    # Add other Eventuate Tram properties as needed 

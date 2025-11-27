@@ -1,0 +1,11 @@
+com/enventuate/common/saga/commands/ReserveInventoryReply.class
+com/enventuate/common/saga/commands/ShipOrderReply.class
+com/enventuate/common/saga/commands/CancelShipmentCommand.class
+com/enventuate/common/saga/commands/ReleaseInventoryCommand.class
+com/enventuate/common/events/OrderStatusChangedEvent.class
+com/enventuate/common/saga/commands/ProcessPaymentReply.class
+com/enventuate/common/saga/commands/ShipOrderCommand.class
+com/enventuate/common/saga/commands/ProcessPaymentCommand.class
+com/enventuate/common/saga/commands/ReserveInventoryCommand.class
+com/enventuate/common/saga/OrderSagaData.class
+com/enventuate/common/saga/commands/RefundPaymentCommand.class
